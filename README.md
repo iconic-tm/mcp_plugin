@@ -67,6 +67,12 @@ Inside a session, `/plugin install gt-protocol --marketplace iconic-tm/mcp_plugi
 
 It reads market data, GT's signals, your bots, deals and balances, runs backtests, and runs paper bots on simulated funds. It cannot place live orders, start or stop live bots, or move funds. Your exchange API keys stay in GT App. Backtests model fees and slippage; simulated results do not predict future results. Nothing here is investment advice.
 
+## Not investment advice
+
+GT's signals, market data and backtest results are general information, the same for every user. They are not personal investment advice and do not take your situation, goals or risk tolerance into account. Trading crypto carries a high risk of loss. Decide for yourself, or talk to a licensed adviser.
+
+Disclosure: GT Protocol is not paid by any project, token issuer or exchange to promote the assets covered by its signals. GT Protocol and its team do not hold positions in the assets its signals cover.
+
 ## Support
 
 - Contact: https://www.gt-protocol.io/contacts/
